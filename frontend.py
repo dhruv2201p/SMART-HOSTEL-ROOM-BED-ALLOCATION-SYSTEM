@@ -948,7 +948,7 @@ with tab_search:
                     room_badge = f"Room {student_rec['room']} • Bed #{student_rec['bed']}" if is_allocated else "Not Allocated (Waitlisted)"
                     badge_style = "color:#34d399; background:rgba(16,185,129,0.15);" if is_allocated else "color:#fbbf24; background:rgba(245,158,11,0.15);"
 
-                    st.markdown(f"""
+                    pass_html = f"""
                     <div class="id-card">
                         <div style="display:flex; justify-content:space-between; align-items:center;">
                             <div style="font-size:0.75rem; letter-spacing:1px; font-weight:800; color:#a78bfa; text-transform:uppercase;">
@@ -993,7 +993,8 @@ with tab_search:
                             <span>Session 2026-27</span>
                         </div>
                     </div>
-                    """.replace("                    ", ""), unsafe_allow_html=True)
+                    """
+                    st.markdown("\n".join(line.lstrip() for line in pass_html.splitlines()), unsafe_allow_html=True)
 
                 with col_c2:
                     st.markdown("#### Quick Actions")
