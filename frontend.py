@@ -634,7 +634,7 @@ with tab_overview:
                     """
 
             card_html += "</div>"
-            st.markdown(card_html, unsafe_allow_html=True)
+            st.markdown("\n".join(line.lstrip() for line in card_html.splitlines()), unsafe_allow_html=True)
 
 
 # =========================================================
