@@ -34,20 +34,12 @@ Built with Python and Streamlit.
 
 ---
 
-## ☁️ Deployment on Render
+## ☁️ Deployment on Streamlit Community Cloud
 
-This repository is pre-configured for **Render** using `render.yaml`, `requirements.txt`, and `.streamlit/config.toml`.
+This repository is pre-configured for **Streamlit Community Cloud** (`share.streamlit.io`) using `requirements.txt` and `.streamlit/config.toml`.
 
-### Option A: Automatic Blueprint Deployment
 1. Push this repository to GitHub.
-2. In [Render Dashboard](https://dashboard.render.com), click **New +** > **Blueprint**.
-3. Connect your GitHub repository. Render will automatically detect `render.yaml` and configure everything.
-
-### Option B: Manual Web Service Setup
-1. In Render Dashboard, click **New +** > **Web Service**.
-2. Connect your GitHub repository.
-3. Configure settings:
-   - **Environment**: `Python 3`
-   - **Build Command**: `pip install -r requirements.txt`
-   - **Start Command**: `streamlit run frontend.py --server.port $PORT --server.address 0.0.0.0`
-4. Click **Create Web Service**.
+2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with **GitHub**.
+3. Click **Create app** > **Deploy a public app from GitHub**.
+4. Select your repository (`dhruv2201p/SMART-HOSTEL-ROOM-BED-ALLOCATION-SYSTEM`), branch `main`, and main file path `frontend.py`.
+5. Click **Deploy**.
