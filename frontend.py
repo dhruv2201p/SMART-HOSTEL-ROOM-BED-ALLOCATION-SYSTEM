@@ -993,7 +993,7 @@ with tab_search:
                             <span>Session 2026-27</span>
                         </div>
                     </div>
-                    """, unsafe_allow_html=True)
+                    """.replace("                    ", ""), unsafe_allow_html=True)
 
                 with col_c2:
                     st.markdown("#### Quick Actions")
